@@ -1,0 +1,1 @@
+The solution from freeCodeCamp uses more attributes such as the allow list that enables different features such as the possibility to share the video and to enable rotation of the screen, allows fullscreen mode and uses the referrerpolicy attribute that allows to control which data is sent for the site that the iframe content is. 
