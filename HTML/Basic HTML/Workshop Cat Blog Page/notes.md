@@ -1,0 +1,1 @@
+For the step 11, I had to delete other article elements in the browser, because the test was counting the number of paragraphs inside an article element. With multiple articles, more than two paragraph elements exist inside the article element. This change was only performed in the freeCodeCamp editor
